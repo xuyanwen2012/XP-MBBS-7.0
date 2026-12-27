@@ -9,7 +9,7 @@
 | | |
 | --- | --- |
 | ![标题画面，菜单后面正在打仗](docs/images/title.png) | ![为第一队挑选士兵](docs/images/choose-troops.png) |
-| ![英雄被敌人围攻](docs/images/battle.png) | ![战斗前部署各队](docs/images/deploy.png) |
+| ![两队士兵交战](docs/images/battle.png) | ![战斗前部署各队](docs/images/deploy.png) |
 
 ## 有什么
 

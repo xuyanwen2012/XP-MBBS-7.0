@@ -9,7 +9,7 @@ Real-time battles between whole armies, on the map, in RPG Maker XP. Pick a batt
 | | |
 | --- | --- |
 | ![The title screen, with a battle going on behind the menu](docs/images/title.png) | ![Choosing soldiers for the first squad](docs/images/choose-troops.png) |
-| ![A hero surrounded by enemies](docs/images/battle.png) | ![Placing the squads before the battle](docs/images/deploy.png) |
+| ![Two squads fighting](docs/images/battle.png) | ![Placing the squads before the battle](docs/images/deploy.png) |
 
 ## What is in it
 

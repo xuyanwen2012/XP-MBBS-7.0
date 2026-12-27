@@ -27,5 +27,5 @@ The game is kept as it was in 2020, so these are written down and not fixed. The
 ## In the files
 
 - `Game.ini` and the title screen say version 1.05, and the entry for the update check says 1.06. The update check (script 424) is never called.
-- Many titles in the script list have lost their Chinese characters and show `?`.
+- Many titles in the script list have lost their Chinese characters and show `?`. So has the name of the money, so a reward reads "20 ???".
 - No script uses `kernel33.dll` or `user33.dll`.
