@@ -1,0 +1,23 @@
+name: Check
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - name: Look for mistakes
+        run: bundle exec rubocop
+      - name: Compare scripts/ with the game
+        run: ruby tools/export_scripts.rb --check

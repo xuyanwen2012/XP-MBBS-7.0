@@ -57,6 +57,8 @@ It is kept as it was in 2020. The known problems are listed in [docs/KNOWN-ISSUE
 
 RPG Maker XP keeps all scripts in one binary file, `Data/Scripts.rxdata`. The scripts of the battle system are also in [scripts/](scripts) as text, to read and search. The game does not load that folder. After a change in RPG Maker XP, `ruby tools/export_scripts.rb` writes it again.
 
+[RuboCop](https://rubocop.org) looks for mistakes in the scripts: `bundle install`, then `bundle exec rubocop`. What it found in the old code is listed in `.rubocop_todo.yml`, so it only reports what is new. Do not let it correct `scripts/`: the game does not load that folder, and RPG Maker XP has Ruby 1.8, which cannot read all that RuboCop writes.
+
 | Folder | Holds |
 | --- | --- |
 | [scripts/battle](scripts/battle) | The battle: squads, formations, soldiers, the hero, missiles |
