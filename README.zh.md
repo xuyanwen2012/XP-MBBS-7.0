@@ -55,6 +55,8 @@ vkrgss XP-MBBS-7.0
 
 RPG Maker XP 把全部脚本存在一个二进制文件 `Data/Scripts.rxdata` 里。战斗系统的脚本另外以文本形式放在 [scripts/](scripts)，方便阅读和搜索，游戏不会读取这个目录。在 RPG Maker XP 里改过脚本后，运行 `ruby tools/export_scripts.rb` 重新导出。
 
+[RuboCop](https://rubocop.org) 用来检查脚本里的错误：先运行 `bundle install`，再运行 `bundle exec rubocop`。旧代码里已有的问题记在 `.rubocop_todo.yml`，所以它只报告新问题。不要用它自动修改 `scripts/`：游戏不读取这个目录，而且 RPG Maker XP 用的是 Ruby 1.8，不认识 RuboCop 改出的某些写法。
+
 | 目录 | 内容 |
 | --- | --- |
 | [scripts/battle](scripts/battle) | 战斗：队伍、阵形、士兵、英雄、飞行物 |

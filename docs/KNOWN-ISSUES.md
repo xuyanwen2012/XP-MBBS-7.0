@@ -1,6 +1,6 @@
 # Known issues
 
-The game is kept as it was in 2020, so these are written down and not fixed. They were found in December 2026 by reading the scripts and by running the game in [vkrgss](https://github.com/xuyanwen2012/vkrgss-rs). Numbers are positions in the script list, and the names of the files in [scripts/](../scripts) start with them. A script without a link is not exported.
+The game is kept as it was in 2020, so these are written down and not fixed. They were found in December 2026 by reading the scripts, by running RuboCop on them, and by running the game in [vkrgss](https://github.com/xuyanwen2012/vkrgss-rs). Numbers are positions in the script list, and the names of the files in [scripts/](../scripts) start with them. A script without a link is not exported.
 
 ## In the menu
 
@@ -12,6 +12,8 @@ The game is kept as it was in 2020, so these are written down and not fixed. The
 
 - **Escape, X or 0 on the number pad kills one soldier in every enemy squad.** This was a key for testing ([154](../scripts/battle/154%20EFS%20Controll%20Method.rb), `_update_efs_input`). G and F show debugging messages.
 - **Morale is not checked for all of the player's squads.** `efs_team_think` ([152](../scripts/battle/152%20EFS%20Main%20Method.rb)) leaves its loop with `return if @player_controll` at the first squad that is not charging or retreating. The squads after it do not run when their morale breaks. The enemy's squads always do.
+- **A squad's order is not reset when it is refilled.** `refill` ([158](../scripts/battle/158%20EFS%20Groups%20Fundamental.rb)) says `@group_move_type == 0`, which compares, where `=` was probably meant.
+- **Only one of the two sounds for a fall without heavy armour is ever played.** `rand(1)` is always 0, so `bodyfall_02` is never chosen ([163](../scripts/battle/163%20EFS_Battler1.5%20Functional.rb), [168](../scripts/battle/168%20EFS_Hero.rb)). Horsemen have the same `rand(1)` where they were probably meant to move one step more at times ([172](../scripts/battle/172%20EFS_Horseman.rb), [173](../scripts/battle/173%20EFS_Missile_Horse.rb)).
 
 ## In the campaign
 

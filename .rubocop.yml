@@ -1,0 +1,39 @@
+# scripts/ is the game's own code, for the Ruby 1.8 in RPG Maker XP, and it is
+# kept as it was written. There RuboCop only looks for mistakes. Do not correct
+# it with "rubocop -a": the game does not load scripts/, and some corrections
+# write Ruby that RPG Maker XP cannot read.
+inherit_from: .rubocop_todo.yml
+
+AllCops:
+  NewCops: enable
+  SuggestExtensions: false
+  # The oldest version that RuboCop can read. RPG Maker XP has 1.8.
+  TargetRubyVersion: 2.0
+
+Bundler:
+  Exclude: ['scripts/**/*']
+Layout:
+  Exclude: ['scripts/**/*']
+Metrics:
+  Exclude: ['scripts/**/*']
+Naming:
+  Exclude: ['scripts/**/*']
+Security:
+  Exclude: ['scripts/**/*']
+Style:
+  Exclude: ['scripts/**/*']
+
+# Only a matter of taste, and there are hundreds in scripts/.
+Lint/AmbiguousOperatorPrecedence:
+  Enabled: false
+Lint/AmbiguousRange:
+  Enabled: false
+
+Metrics/AbcSize:
+  Max: 25
+Metrics/MethodLength:
+  Max: 20
+
+# Data/Scripts.rxdata is a Marshal file, and it is our own.
+Security/MarshalLoad:
+  Exclude: ['tools/export_scripts.rb']
