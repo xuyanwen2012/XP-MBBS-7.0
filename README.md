@@ -78,7 +78,7 @@ RPG Maker XP keeps all scripts in one binary file, `Data/Scripts.rxdata`. The sc
 
 ## License
 
-The scripts in `scripts/` and the tool in `tools/` are under the [MIT License](LICENSE). Nothing else here is: not the engine, the scripts by others, the graphics, the music or the sounds. An earlier version of this page said that the whole project was under the MIT License. That was a mistake.
+The scripts in `scripts/` and the tool in `tools/` are under the [MIT License](LICENSE). Nothing else here is: not the engine, the scripts by others, the graphics, the music or the sounds. [THIRD-PARTY.md](THIRD-PARTY.md) has the details. An earlier version of this page said that the whole project was under the MIT License. That was a mistake.
 
 ## Credits
 

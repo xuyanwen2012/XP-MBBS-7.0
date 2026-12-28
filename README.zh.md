@@ -76,7 +76,7 @@ RPG Maker XP 把全部脚本存在一个二进制文件 `Data/Scripts.rxdata` �
 
 ## 许可证
 
-`scripts/` 里的脚本和 `tools/` 里的工具采用 [MIT 许可证](LICENSE)。其他内容都不在内，包括引擎、别人的脚本、图片、音乐和音效。这一页以前写整个项目都采用 MIT 许可证，那是错的。
+`scripts/` 里的脚本和 `tools/` 里的工具采用 [MIT 许可证](LICENSE)。其他内容都不在内，包括引擎、别人的脚本、图片、音乐和音效，详见 [THIRD-PARTY.md](THIRD-PARTY.md)。这一页以前写整个项目都采用 MIT 许可证，那是错的。
 
 ## 致谢
 
