@@ -6,7 +6,7 @@
 #   ruby tools/export_scripts.rb --check  fail if scripts/ and the game differ
 #
 # The game runs Data/Scripts.rxdata only. Edit the scripts in RPG Maker XP, then
-# run this again. Scripts by other people are left out: see LICENSE.
+# run this again. Scripts by other people are left out: see THIRD-PARTY.md.
 
 require 'zlib'
 
